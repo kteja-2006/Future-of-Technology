@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Future Scenarios Hub - Explore multiple technological pathways and their implications through interactive scenario planning tools">
+    <title>Future Scenarios Hub - Future Tech Odyssey</title>
+    <link rel="stylesheet" href="../css/main.css">
+  
+  <script type="module" async src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Ffuturetec2237back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.12"></script>
+  <script type="module" defer src="https://static.rocket.new/rocket-shot.js?v=0.0.2"></script>
+  </head>
+<body class="bg-background text-text-primary overflow-x-hidden">
+    
+    <!-- Navigation Overlay -->
+    <nav id="mainNav" class="fixed top-0 left-0 right-0 z-fixed backdrop-blur-glass bg-background/80 border-b border-border transition-all duration-300">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <a href="hero_landing.html" class="flex items-center gap-3 group">
+                    <svg class="w-10 h-10 transition-transform duration-300 group-hover:scale-110" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="20" cy="20" r="18" stroke="url(#logoGradient)" stroke-width="2" class="animate-pulse"/>
+                        <path d="M20 8 L20 32 M12 20 L28 20" stroke="url(#logoGradient)" stroke-width="2" stroke-linecap="round"/>
+                        <circle cx="20" cy="20" r="3" fill="url(#logoGradient)"/>
+                        <defs>
+                            <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#00D4FF"/>
+                                <stop offset="100%" style="stop-color:#8B5CF6"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <span class="font-headline text-xl font-bold text-gradient-primary">Future Tech Odyssey</span>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center gap-8">
+                    <a href="hero_landing.html" class="font-body text-sm text-text-secondary hover:text-primary transition-colors duration-300">Home</a>
+                    <a href="historical_context_section.html" class="font-body text-sm text-text-secondary hover:text-primary transition-colors duration-300">History</a>
+                    <a href="current_technology_showcase.html" class="font-body text-sm text-text-secondary hover:text-primary transition-colors duration-300">Current Tech</a>
+                    <a href="future_scenarios_hub.html" class="font-body text-sm text-primary hover:text-primary-300 transition-colors duration-300">Future</a>
+                    <a href="environmental_impact_zone.html" class="font-body text-sm text-text-secondary hover:text-primary transition-colors duration-300">Impact</a>
+                    <a href="conclusion_portal.html" class="font-body text-sm text-text-secondary hover:text-primary transition-colors duration-300">Conclusion</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="lg:hidden p-2 text-text-primary hover:text-primary transition-colors duration-300" aria-label="Toggle mobile menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="hidden lg:hidden mt-4 pb-4 border-t border-border pt-4">
+                <div class="flex flex-col gap-4">
+                    <a href="hero_landing.html" class="font-body text-sm text-text-secondary hover:text-primary transition-colors duration-300">Home</a>
+                    <a href="historical_context_section.html" class="font-body text-sm text-text-secondary hover:text-primary transition-colors duration-300">History</a>
+                    <a href="current_technology_showcase.html" class="font-body text-sm text-text-secondary hover:text-primary transition-colors duration-300">Current Tech</a>
+                    <a href="future_scenarios_hub.html" class="font-body text-sm text-primary hover:text-primary-300 transition-colors duration-300">Future</a>
+                    <a href="environmental_impact_zone.html" class="font-body text-sm text-text-secondary hover:text-primary transition-colors duration-300">Impact</a>
+                    <a href="conclusion_portal.html" class="font-body text-sm text-text-secondary hover:text-primary transition-colors duration-300">Conclusion</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="heroSection" class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
+        <!-- Animated Background Grid -->
+        <div class="absolute inset-0 grid-pattern opacity-30"></div>
+        
+        <!-- Gradient Overlay -->
+        <div class="absolute inset-0 bg-gradient-to-br from-accent/5 via-primary/5 to-secondary/5"></div>
+
+        <!-- Animated Particles -->
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="particle absolute w-2 h-2 bg-accent rounded-full opacity-60 animate-pulse" style="top: 20%; left: 10%; animation-delay: 0s;"></div>
+            <div class="particle absolute w-1 h-1 bg-primary rounded-full opacity-40 animate-pulse" style="top: 40%; left: 80%; animation-delay: 1s;"></div>
+            <div class="particle absolute w-3 h-3 bg-secondary rounded-full opacity-50 animate-pulse" style="top: 60%; left: 30%; animation-delay: 2s;"></div>
+            <div class="particle absolute w-2 h-2 bg-accent rounded-full opacity-70 animate-pulse" style="top: 80%; left: 70%; animation-delay: 1.5s;"></div>
+            <div class="particle absolute w-1 h-1 bg-primary rounded-full opacity-60 animate-pulse" style="top: 30%; left: 50%; animation-delay: 0.5s;"></div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 container mx-auto px-6 py-20">
+            <div class="max-w-5xl mx-auto text-center">
+                <!-- Main Heading -->
+                <div class="fade-in mb-8">
+                    <h1 class="font-headline text-5xl md:text-7xl lg:text-8xl font-bold mb-6 leading-tight">
+                        <span class="text-gradient-accent">Future</span>
+                        <br/>
+                        <span class="text-gradient-primary">Scenarios Hub</span>
+                    </h1>
+                    <div class="flex items-center justify-center gap-4 mb-6">
+                        <div class="h-px w-16 bg-gradient-to-r from-transparent to-accent"></div>
+                        <p class="font-accent text-accent text-sm tracking-wider uppercase">Explore Tomorrow's Possibilities</p>
+                        <div class="h-px w-16 bg-gradient-to-l from-transparent to-accent"></div>
+                    </div>
+                </div>
+
+                <!-- Subtitle -->
+                <div class="fade-in mb-12" style="animation-delay: 0.2s;">
+                    <p class="font-body text-xl md:text-2xl text-text-secondary max-w-3xl mx-auto leading-relaxed">
+                        Navigate through multiple technological pathways and discover how different choices shape our future. 
+                        Interactive scenario planning for decision-makers and visionaries.
+                    </p>
+                </div>
+
+                <!-- Quick Stats -->
+                <div class="fade-in grid grid-cols-1 md:grid-cols-3 gap-6 mb-16" style="animation-delay: 0.4s;">
+                    <div class="card-elevated text-center p-6">
+                        <div class="font-headline text-4xl font-bold text-accent mb-2">12</div>
+                        <div class="font-body text-sm text-text-secondary">Future Scenarios</div>
+                    </div>
+                    <div class="card-elevated text-center p-6">
+                        <div class="font-headline text-4xl font-bold text-primary mb-2">50+</div>
+                        <div class="font-body text-sm text-text-secondary">Decision Points</div>
+                    </div>
+                    <div class="card-elevated text-center p-6">
+                        <div class="font-headline text-4xl font-bold text-secondary mb-2">∞</div>
+                        <div class="font-body text-sm text-text-secondary">Possible Outcomes</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <div class="flex flex-col items-center gap-2">
+                <span class="font-accent text-xs text-text-secondary uppercase tracking-wider">Explore Scenarios</span>
+                <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scenario Categories Section -->
+    <section id="categoriesSection" class="relative py-20 bg-surface">
+        <div class="container mx-auto px-6">
+            <div class="max-w-6xl mx-auto">
+                <!-- Section Header -->
+                <div class="text-center mb-16 fade-in">
+                    <h2 class="font-headline text-4xl md:text-5xl font-bold mb-6 text-gradient-primary">Choose Your Path</h2>
+                    <p class="font-body text-lg text-text-secondary max-w-3xl mx-auto">
+                        Select a technological domain to explore potential futures and their implications
+                    </p>
+                </div>
+
+                <!-- Categories Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- AI & Machine Learning -->
+                    <div class="card-hover cursor-pointer scenario-card" data-scenario="ai" style="animation-delay: 0.1s;">
+                        <div class="relative overflow-hidden rounded-lg mb-6">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1d007642e-1764655545206.png" 
+                                 alt="Artificial Intelligence and Machine Learning visualization with neural networks and data processing" 
+                                 class="w-full h-48 object-cover transition-transform duration-300 hover:scale-105"
+                                 loading="lazy"
+                                 onerror="this.src='https://images.pixabay.com/photo/2023/01/26/22/14/ai-generated-7747171_1280.jpg'; this.onerror=null;">
+                            <div class="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent"></div>
+                        </div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-12 h-12 rounded-lg bg-primary/10 border border-primary/20 flex items-center justify-center glow-primary">
+                                <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-headline text-xl font-semibold text-text-primary">AI & Machine Learning</h3>
+                        </div>
+                        <p class="font-body text-text-secondary leading-relaxed mb-4">
+                            Explore scenarios from AGI emergence to AI governance, automation impacts, and human-AI collaboration models.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="badge-primary">8 Scenarios</span>
+                            <svg class="w-5 h-5 text-primary transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- Biotechnology -->
+                    <div class="card-hover cursor-pointer scenario-card" data-scenario="biotech" style="animation-delay: 0.2s;">
+                        <div class="relative overflow-hidden rounded-lg mb-6">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_17b59dacd-1764662306251.png" 
+                                 alt="Biotechnology laboratory with DNA sequencing equipment and genetic research tools" 
+                                 class="w-full h-48 object-cover transition-transform duration-300 hover:scale-105"
+                                 loading="lazy"
+                                 onerror="this.src='https://images.unsplash.com/photo-1559757148-5c350d0d3c56?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;">
+                            <div class="absolute inset-0 bg-gradient-to-t from-secondary/20 to-transparent"></div>
+                        </div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-12 h-12 rounded-lg bg-secondary/10 border border-secondary/20 flex items-center justify-center glow-secondary">
+                                <svg class="w-6 h-6 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-headline text-xl font-semibold text-text-primary">Biotechnology</h3>
+                        </div>
+                        <p class="font-body text-text-secondary leading-relaxed mb-4">
+                            Navigate gene editing futures, longevity breakthroughs, synthetic biology, and personalized medicine pathways.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="badge-secondary">6 Scenarios</span>
+                            <svg class="w-5 h-5 text-secondary transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- Quantum Computing -->
+                    <div class="card-hover cursor-pointer scenario-card" data-scenario="quantum" style="animation-delay: 0.3s;">
+                        <div class="relative overflow-hidden rounded-lg mb-6">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_17292fa0f-1766504110108.png" 
+                                 alt="Quantum computing visualization with quantum circuits and particle interactions" 
+                                 class="w-full h-48 object-cover transition-transform duration-300 hover:scale-105"
+                                 loading="lazy"
+                                 onerror="this.src='https://images.unsplash.com/photo-1635070041078-e363dbe005cb?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;">
+                            <div class="absolute inset-0 bg-gradient-to-t from-accent/20 to-transparent"></div>
+                        </div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-12 h-12 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center glow-accent">
+                                <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-headline text-xl font-semibold text-text-primary">Quantum Computing</h3>
+                        </div>
+                        <p class="font-body text-text-secondary leading-relaxed mb-4">
+                            Discover quantum supremacy impacts, cryptography evolution, and computational breakthrough scenarios.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="badge-accent">5 Scenarios</span>
+                            <svg class="w-5 h-5 text-accent transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- Space Technology -->
+                    <div class="card-hover cursor-pointer scenario-card" data-scenario="space" style="animation-delay: 0.4s;">
+                        <div class="relative overflow-hidden rounded-lg mb-6">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_179a71a5c-1767029939659.png" 
+                                 alt="Space exploration technology with rockets, satellites, and Mars colonization concepts" 
+                                 class="w-full h-48 object-cover transition-transform duration-300 hover:scale-105"
+                                 loading="lazy"
+                                 onerror="this.src='https://images.pexels.com/photos/586063/pexels-photo-586063.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                            <div class="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent"></div>
+                        </div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-12 h-12 rounded-lg bg-primary/10 border border-primary/20 flex items-center justify-center glow-primary">
+                                <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-headline text-xl font-semibold text-text-primary">Space Technology</h3>
+                        </div>
+                        <p class="font-body text-text-secondary leading-relaxed mb-4">
+                            Explore Mars colonization, asteroid mining, space elevators, and interstellar travel possibilities.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="badge-primary">7 Scenarios</span>
+                            <svg class="w-5 h-5 text-primary transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- Energy & Climate -->
+                    <div class="card-hover cursor-pointer scenario-card" data-scenario="energy" style="animation-delay: 0.5s;">
+                        <div class="relative overflow-hidden rounded-lg mb-6">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_179f286bb-1764683451919.png" 
+                                 alt="Renewable energy technology with solar panels, wind turbines, and fusion reactors" 
+                                 class="w-full h-48 object-cover transition-transform duration-300 hover:scale-105"
+                                 loading="lazy"
+                                 onerror="this.src='https://images.unsplash.com/photo-1466611653911-95081537e5b7?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;">
+                            <div class="absolute inset-0 bg-gradient-to-t from-secondary/20 to-transparent"></div>
+                        </div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-12 h-12 rounded-lg bg-secondary/10 border border-secondary/20 flex items-center justify-center glow-secondary">
+                                <svg class="w-6 h-6 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-headline text-xl font-semibold text-text-primary">Energy & Climate</h3>
+                        </div>
+                        <p class="font-body text-text-secondary leading-relaxed mb-4">
+                            Navigate fusion energy breakthroughs, carbon capture technologies, and renewable energy transitions.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="badge-secondary">6 Scenarios</span>
+                            <svg class="w-5 h-5 text-secondary transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- Digital Society -->
+                    <div class="card-hover cursor-pointer scenario-card" data-scenario="digital" style="animation-delay: 0.6s;">
+                        <div class="relative overflow-hidden rounded-lg mb-6">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1e6b2e4d8-1767029938188.png" 
+                                 alt="Digital society visualization with blockchain networks, virtual reality, and digital governance" 
+                                 class="w-full h-48 object-cover transition-transform duration-300 hover:scale-105"
+                                 loading="lazy"
+                                 onerror="this.src='https://images.unsplash.com/photo-1518709268805-4e9042af2176?q=80&w=2925&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;">
+                            <div class="absolute inset-0 bg-gradient-to-t from-accent/20 to-transparent"></div>
+                        </div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-12 h-12 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center glow-accent">
+                                <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-headline text-xl font-semibold text-text-primary">Digital Society</h3>
+                        </div>
+                        <p class="font-body text-text-secondary leading-relaxed mb-4">
+                            Examine metaverse evolution, digital governance, privacy futures, and virtual-physical integration.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="badge-accent">8 Scenarios</span>
+                            <svg class="w-5 h-5 text-accent transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Decision Tree Section -->
+
+    <!-- Scenario Comparison Tool -->
+    <section id="comparisonSection" class="relative py-20 bg-surface">
+        <div class="container mx-auto px-6">
+            <div class="max-w-6xl mx-auto">
+                <!-- Section Header -->
+                <div class="text-center mb-16 fade-in">
+                    <h2 class="font-headline text-4xl md:text-5xl font-bold mb-6 text-gradient-accent">Scenario Comparison</h2>
+                    <p class="font-body text-lg text-text-secondary max-w-3xl mx-auto">
+                        Compare different future scenarios side-by-side to understand their implications and trade-offs
+                    </p>
+                </div>
+
+                <!-- Comparison Tool -->
+                <div class="card-elevated p-8">
+                    <!-- Scenario Selectors -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                        <div>
+                            <label class="block font-headline text-lg font-semibold mb-4 text-text-primary">Scenario A</label>
+                            <select class="input" id="scenarioA">
+                                <option value="">Select a scenario...</option>
+                                <option value="ai-utopia">AI Utopia: Benevolent AGI</option>
+                                <option value="quantum-breakthrough">Quantum Computing Breakthrough</option>
+                                <option value="mars-colony">Mars Colony Established</option>
+                                <option value="fusion-energy">Fusion Energy Mastery</option>
+                                <option value="longevity-escape">Longevity Escape Velocity</option>
+                                <option value="metaverse-society">Metaverse-First Society</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block font-headline text-lg font-semibold mb-4 text-text-primary">Scenario B</label>
+                            <select class="input" id="scenarioB">
+                                <option value="">Select a scenario...</option>
+                                <option value="ai-dystopia">AI Dystopia: Misaligned AGI</option>
+                                <option value="quantum-winter">Quantum Computing Winter</option>
+                                <option value="earth-focused">Earth-Focused Development</option>
+                                <option value="renewable-transition">Renewable Energy Transition</option>
+                                <option value="natural-lifespan">Natural Human Lifespan</option>
+                                <option value="physical-reality">Physical Reality Priority</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Comparison Results -->
+                    <div id="comparisonResults" class="hidden">
+                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                            <!-- Scenario A Details -->
+                            <div class="card border-primary/20">
+                                <div class="flex items-center gap-3 mb-6">
+                                    <div class="w-4 h-4 rounded-full bg-primary"></div>
+                                    <h3 class="font-headline text-xl font-semibold text-primary" id="scenarioATitle">Scenario A</h3>
+                                </div>
+                                <div id="scenarioAContent" class="space-y-4">
+                                    <!-- Dynamic content will be inserted here -->
+                                </div>
+                            </div>
+
+                            <!-- Scenario B Details -->
+                            <div class="card border-secondary/20">
+                                <div class="flex items-center gap-3 mb-6">
+                                    <div class="w-4 h-4 rounded-full bg-secondary"></div>
+                                    <h3 class="font-headline text-xl font-semibold text-secondary" id="scenarioBTitle">Scenario B</h3>
+                                </div>
+                                <div id="scenarioBContent" class="space-y-4">
+                                    <!-- Dynamic content will be inserted here -->
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Comparison Metrics -->
+                        <div class="mt-12 pt-8 border-t border-border">
+                            <h4 class="font-headline text-2xl font-semibold mb-8 text-center text-text-primary">Impact Comparison</h4>
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                                <div class="text-center">
+                                    <div class="font-headline text-lg font-semibold mb-2 text-text-primary">Economic Impact</div>
+                                    <div class="flex items-center justify-center gap-4">
+                                        <div class="flex flex-col items-center">
+                                            <div class="w-16 h-2 bg-surface-elevated rounded-full overflow-hidden">
+                                                <div class="h-full bg-primary rounded-full" style="width: 85%"></div>
+                                            </div>
+                                            <span class="text-xs text-text-secondary mt-1">Scenario A</span>
+                                        </div>
+                                        <div class="flex flex-col items-center">
+                                            <div class="w-16 h-2 bg-surface-elevated rounded-full overflow-hidden">
+                                                <div class="h-full bg-secondary rounded-full" style="width: 60%"></div>
+                                            </div>
+                                            <span class="text-xs text-text-secondary mt-1">Scenario B</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="text-center">
+                                    <div class="font-headline text-lg font-semibold mb-2 text-text-primary">Social Impact</div>
+                                    <div class="flex items-center justify-center gap-4">
+                                        <div class="flex flex-col items-center">
+                                            <div class="w-16 h-2 bg-surface-elevated rounded-full overflow-hidden">
+                                                <div class="h-full bg-primary rounded-full" style="width: 90%"></div>
+                                            </div>
+                                            <span class="text-xs text-text-secondary mt-1">Scenario A</span>
+                                        </div>
+                                        <div class="flex flex-col items-center">
+                                            <div class="w-16 h-2 bg-surface-elevated rounded-full overflow-hidden">
+                                                <div class="h-full bg-secondary rounded-full" style="width: 40%"></div>
+                                            </div>
+                                            <span class="text-xs text-text-secondary mt-1">Scenario B</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="text-center">
+                                    <div class="font-headline text-lg font-semibold mb-2 text-text-primary">Risk Level</div>
+                                    <div class="flex items-center justify-center gap-4">
+                                        <div class="flex flex-col items-center">
+                                            <div class="w-16 h-2 bg-surface-elevated rounded-full overflow-hidden">
+                                                <div class="h-full bg-accent rounded-full" style="width: 30%"></div>
+                                            </div>
+                                            <span class="text-xs text-text-secondary mt-1">Scenario A</span>
+                                        </div>
+                                        <div class="flex flex-col items-center">
+                                            <div class="w-16 h-2 bg-surface-elevated rounded-full overflow-hidden">
+                                                <div class="h-full bg-error rounded-full" style="width: 80%"></div>
+                                            </div>
+                                            <span class="text-xs text-text-secondary mt-1">Scenario B</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Call to Action -->
+                    <div class="text-center mt-8">
+                        <button id="generateReport" class="btn-primary">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                            </svg>
+                            <span>Generate Detailed Report</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personalized Recommendations -->
+    <section id="recommendationsSection" class="relative py-20 overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-secondary/5 via-accent/5 to-primary/5"></div>
+        <div class="absolute inset-0 grid-pattern opacity-20"></div>
+        
+        <div class="relative z-10 container mx-auto px-6">
+            <div class="max-w-6xl mx-auto">
+                <!-- Section Header -->
+                <div class="text-center mb-16 fade-in">
+                    <h2 class="font-headline text-4xl md:text-5xl font-bold mb-6 text-gradient-primary">Personalized Scenarios</h2>
+                    <p class="font-body text-lg text-text-secondary max-w-3xl mx-auto">
+                        Based on your interests and interactions, explore scenarios tailored to your perspective
+                    </p>
+                </div>
+
+                <!-- Interest Quiz -->
+                <div class="card-elevated p-8 mb-12">
+                    <h3 class="font-headline text-2xl font-semibold mb-8 text-center text-text-primary">What interests you most?</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                        <button class="interest-tag btn-outline text-sm" data-interest="innovation">Innovation & Breakthroughs</button>
+                        <button class="interest-tag btn-outline text-sm" data-interest="society">Social Impact</button>
+                        <button class="interest-tag btn-outline text-sm" data-interest="economy">Economic Transformation</button>
+                        <button class="interest-tag btn-outline text-sm" data-interest="environment">Environmental Solutions</button>
+                        <button class="interest-tag btn-outline text-sm" data-interest="ethics">Ethics & Governance</button>
+                        <button class="interest-tag btn-outline text-sm" data-interest="education">Education & Learning</button>
+                        <button class="interest-tag btn-outline text-sm" data-interest="health">Health & Longevity</button>
+                        <button class="interest-tag btn-outline text-sm" data-interest="space">Space Exploration</button>
+                        <button class="interest-tag btn-outline text-sm" data-interest="creativity">Creativity & Arts</button>
+                    </div>
+                    <div class="text-center mt-8">
+                        <button id="getRecommendations" class="btn-secondary">
+                            <span>Get My Recommendations</span>
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Recommended Scenarios -->
+                <div id="recommendedScenarios" class="hidden">
+                    <h3 class="font-headline text-2xl font-semibold mb-8 text-center text-text-primary">Recommended for You</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- Recommendations will be dynamically inserted here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter & Resources Section -->
+    <section id="resourcesSection" class="relative py-20 bg-surface">
+        <div class="container mx-auto px-6">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                    <!-- Newsletter Signup -->
+                    <div class="card-elevated p-8">
+                        <div class="flex items-center gap-3 mb-6">
+                            <div class="w-12 h-12 rounded-lg bg-primary/10 border border-primary/20 flex items-center justify-center glow-primary">
+                                <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-headline text-2xl font-semibold text-text-primary">Future Insights Newsletter</h3>
+                        </div>
+                        <p class="font-body text-text-secondary mb-6 leading-relaxed">
+                            Stay updated with the latest scenario analyses, emerging technology insights, and future planning resources.
+                        </p>
+                        <form class="space-y-4">
+                            <input type="email" placeholder="Enter your email address" class="input" required>
+                            <div class="flex items-start gap-3">
+                                <input type="checkbox" id="newsletter-consent" class="mt-1" required>
+                                <label for="newsletter-consent" class="font-body text-sm text-text-secondary">
+                                    I agree to receive future technology insights and scenario updates. Unsubscribe anytime.
+                                </label>
+                            </div>
+                            <button type="submit" class="btn-primary w-full">
+                                <span>Subscribe to Updates</span>
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/>
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Resource Downloads -->
+                    <div class="card-elevated p-8">
+                        <div class="flex items-center gap-3 mb-6">
+                            <div class="w-12 h-12 rounded-lg bg-secondary/10 border border-secondary/20 flex items-center justify-center glow-secondary">
+                                <svg class="w-6 h-6 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-headline text-2xl font-semibold text-text-primary">Educational Resources</h3>
+                        </div>
+                        <p class="font-body text-text-secondary mb-6 leading-relaxed">
+                            Access detailed reports, infographics, and presentation materials for educational and professional use.
+                        </p>
+                        <div class="space-y-4">
+                            <a href="javascript:void(0)" class="flex items-center justify-between p-4 border border-border rounded-lg hover:border-secondary transition-colors duration-300">
+                                <div class="flex items-center gap-3">
+                                    <svg class="w-5 h-5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                                    </svg>
+                                    <span class="font-body text-text-primary">Future Scenarios Report 2025</span>
+                                </div>
+                                <span class="badge-secondary">PDF</span>
+                            </a>
+                            <a href="javascript:void(0)" class="flex items-center justify-between p-4 border border-border rounded-lg hover:border-accent transition-colors duration-300">
+                                <div class="flex items-center gap-3">
+                                    <svg class="w-5 h-5 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                                    </svg>
+                                    <span class="font-body text-text-primary">Technology Timeline Infographic</span>
+                                </div>
+                                <span class="badge-accent">PNG</span>
+                            </a>
+                            <a href="javascript:void(0)" class="flex items-center justify-between p-4 border border-border rounded-lg hover:border-primary transition-colors duration-300">
+                                <div class="flex items-center gap-3">
+                                    <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 4V2a1 1 0 011-1h8a1 1 0 011 1v2m-9 0h10a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2z"/>
+                                    </svg>
+                                    <span class="font-body text-text-primary">Educator's Presentation Kit</span>
+                                </div>
+                                <span class="badge-primary">PPTX</span>
+                            </a>
+                        </div>
+                        <div class="mt-6 pt-6 border-t border-border">
+                            <p class="font-body text-xs text-text-secondary">
+                                Educational licensing available for academic institutions. Contact us for bulk access.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="relative bg-surface border-t border-border py-12">
+        <div class="container mx-auto px-6">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-8">
+                    <!-- Brand -->
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <svg class="w-8 h-8" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="20" cy="20" r="18" stroke="url(#footerLogoGradient)" stroke-width="2"/>
+                                <path d="M20 8 L20 32 M12 20 L28 20" stroke="url(#footerLogoGradient)" stroke-width="2" stroke-linecap="round"/>
+                                <circle cx="20" cy="20" r="3" fill="url(#footerLogoGradient)"/>
+                                <defs>
+                                    <linearGradient id="footerLogoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#00D4FF"/>
+                                        <stop offset="100%" style="stop-color:#8B5CF6"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                            <span class="font-headline text-lg font-bold text-gradient-primary">Future Tech Odyssey</span>
+                        </div>
+                        <p class="font-body text-sm text-text-secondary leading-relaxed">
+                            Exploring the intersection of human curiosity and technological evolution through immersive storytelling.
+                        </p>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div>
+                        <h3 class="font-headline text-lg font-semibold mb-4 text-text-primary">Quick Links</h3>
+                        <ul class="space-y-2">
+                            <li><a href="historical_context_section.html" class="font-body text-sm text-text-secondary hover:text-primary transition-colors duration-300">Historical Context</a></li>
+                            <li><a href="current_technology_showcase.html" class="font-body text-sm text-text-secondary hover:text-primary transition-colors duration-300">Current Technologies</a></li>
+                            <li><a href="future_scenarios_hub.html" class="font-body text-sm text-text-secondary hover:text-primary transition-colors duration-300">Future Scenarios</a></li>
+                            <li><a href="environmental_impact_zone.html" class="font-body text-sm text-text-secondary hover:text-primary transition-colors duration-300">Environmental Impact</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Connect -->
+                    <div>
+                        <h3 class="font-headline text-lg font-semibold mb-4 text-text-primary">Connect</h3>
+                        <div class="flex gap-4">
+                            <a href="javascript:void(0)" class="w-10 h-10 rounded-full bg-primary/10 border border-primary/20 flex items-center justify-center hover:bg-primary/20 transition-colors duration-300 glow-primary" aria-label="Twitter">
+                                <svg class="w-5 h-5 text-primary" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/>
+                                </svg>
+                            </a>
+                            <a href="javascript:void(0)" class="w-10 h-10 rounded-full bg-secondary/10 border border-secondary/20 flex items-center justify-center hover:bg-secondary/20 transition-colors duration-300 glow-secondary" aria-label="LinkedIn">
+                                <svg class="w-5 h-5 text-secondary" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/>
+                                    <circle cx="4" cy="4" r="2"/>
+                                </svg>
+                            </a>
+                            <a href="javascript:void(0)" class="w-10 h-10 rounded-full bg-accent/10 border border-accent/20 flex items-center justify-center hover:bg-accent/20 transition-colors duration-300 glow-accent" aria-label="GitHub">
+                                <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.167 22 16.418 22 12c0-5.523-4.477-10-10-10z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Copyright -->
+                <div class="pt-8 border-t border-border text-center">
+                    <p class="font-body text-sm text-text-secondary">
+                        © 2025 Future Tech Odyssey. All Rights Reserved.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Progress Indicator -->
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Scroll Animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in, .slide-in-left, .slide-in-right').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Navbar Scroll Effect
+        let lastScroll = 0;
+        const navbar = document.getElementById('mainNav');
+
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+
+            if (currentScroll > 100) {
+                navbar.classList.add('shadow-lg');
+            } else {
+                navbar.classList.remove('shadow-lg');
+            }
+
+            lastScroll = currentScroll;
+        });
+
+        // Scenario Card Interactions
+        document.querySelectorAll('.scenario-card').forEach(card => {
+            card.addEventListener('click', () => {
+                const scenario = card.dataset.scenario;
+                // Simulate navigation to detailed scenario view
+                console.log(`Navigating to ${scenario} scenarios`);
+                // In a real implementation, this would navigate to a detailed view
+            });
+        });
+
+        // Decision Tree Logic
+        const decisionOptions = document.querySelectorAll('.decision-option');
+        const questions = [
+            {
+                question: "How should humanity prioritize AI development?",
+                description: "This fundamental choice will influence the trajectory of artificial intelligence and its impact on society.",
+                options: [
+                    { id: 'safety', title: 'Safety First Approach', description: 'Prioritize AI safety research, robust testing, and gradual deployment with extensive oversight.' },
+                    { id: 'innovation', title: 'Innovation Acceleration', description: 'Fast-track AI development to solve urgent global challenges, accepting calculated risks.' }
+                ]
+            },
+            {
+                question: "What role should governments play in technology regulation?",
+                description: "The balance between innovation and oversight will shape technological development.",
+                options: [
+                    { id: 'minimal', title: 'Minimal Intervention', description: 'Let market forces and self-regulation guide technological development.' },
+                    { id: 'active', title: 'Active Governance', description: 'Implement comprehensive frameworks to guide and control technology deployment.' }
+                ]
+            }
+        ];
+
+        let currentQuestionIndex = 0;
+        let userChoices = [];
+
+        decisionOptions.forEach(option => {
+            option.addEventListener('click', () => {
+                const choice = option.dataset.choice;
+                userChoices.push(choice);
+                
+                // Visual feedback
+                option.classList.add('border-primary', 'bg-primary/5');
+                
+                // Move to next question after delay
+                setTimeout(() => {
+                    currentQuestionIndex++;
+                    if (currentQuestionIndex < questions.length) {
+                        updateDecisionTree();
+                    } else {
+                        showResults();
+                    }
+                }, 1000);
+            });
+        });
+
+        function updateDecisionTree() {
+            // Update question content
+            const currentQuestion = document.getElementById('currentQuestion');
+            const question = questions[currentQuestionIndex];
+            
+            currentQuestion.querySelector('h3').textContent = question.question;
+            currentQuestion.querySelector('p').textContent = question.description;
+            
+            // Update progress indicator
+            const progressDots = document.querySelectorAll('.w-3.h-3.rounded-full');
+            progressDots[currentQuestionIndex].classList.remove('bg-border');
+            progressDots[currentQuestionIndex].classList.add('bg-primary');
+        }
+
+        function showResults() {
+            // Show personalized scenario recommendations based on choices
+            const decisionTree = document.getElementById('decisionTree');
+            decisionTree.innerHTML = `
+                <div class="text-center">
+                    <h3 class="font-headline text-2xl font-semibold mb-6 text-text-primary">Your Personalized Scenario Path</h3>
+                    <p class="font-body text-text-secondary mb-8">Based on your choices, here are the scenarios most relevant to your perspective:</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="card border-primary/20 p-6">
+                            <h4 class="font-headline text-lg font-semibold mb-3 text-primary">Recommended Scenario</h4>
+                            <p class="font-body text-sm text-text-secondary">AI Safety-First Future: Gradual AGI development with robust oversight</p>
+                        </div>
+                        <div class="card border-secondary/20 p-6">
+                            <h4 class="font-headline text-lg font-semibold mb-3 text-secondary">Alternative Path</h4>
+                            <p class="font-body text-sm text-text-secondary">Regulated Innovation: Balanced approach to technological advancement</p>
+                        </div>
+                    </div>
+                    <button class="btn-primary mt-8" onclick="location.reload()">
+                        <span>Explore Another Path</span>
+                    </button>
+                </div>
+            `;
+        }
+
+        // Scenario Comparison Tool
+        const scenarioA = document.getElementById('scenarioA');
+        const scenarioB = document.getElementById('scenarioB');
+        const comparisonResults = document.getElementById('comparisonResults');
+
+        function updateComparison() {
+            if (scenarioA.value && scenarioB.value) {
+                comparisonResults.classList.remove('hidden');
+                
+                // Update scenario titles
+                document.getElementById('scenarioATitle').textContent = scenarioA.options[scenarioA.selectedIndex].text;
+                document.getElementById('scenarioBTitle').textContent = scenarioB.options[scenarioB.selectedIndex].text;
+                
+                // Add sample content (in real implementation, this would be dynamic)
+                document.getElementById('scenarioAContent').innerHTML = `
+                    <div class="space-y-3">
+                        <div><strong>Timeline:</strong> 2030-2040</div>
+                        <div><strong>Key Technologies:</strong> Advanced AI, Automation, Neural Interfaces</div>
+                        <div><strong>Social Impact:</strong> Reduced inequality, enhanced human capabilities</div>
+                        <div><strong>Economic Model:</strong> Post-scarcity economy with UBI</div>
+                    </div>
+                `;
+                
+                document.getElementById('scenarioBContent').innerHTML = `
+                    <div class="space-y-3">
+                        <div><strong>Timeline:</strong> 2025-2035</div>
+                        <div><strong>Key Technologies:</strong> Misaligned AI, Surveillance Systems</div>
+                        <div><strong>Social Impact:</strong> Increased inequality, loss of privacy</div>
+                        <div><strong>Economic Model:</strong> Concentrated wealth, mass unemployment</div>
+                    </div>
+                `;
+            }
+        }
+
+        scenarioA.addEventListener('change', updateComparison);
+        scenarioB.addEventListener('change', updateComparison);
+
+        // Interest Tags for Personalized Recommendations
+        const interestTags = document.querySelectorAll('.interest-tag');
+        const selectedInterests = new Set();
+
+        interestTags.forEach(tag => {
+            tag.addEventListener('click', () => {
+                const interest = tag.dataset.interest;
+                
+                if (selectedInterests.has(interest)) {
+                    selectedInterests.delete(interest);
+                    tag.classList.remove('btn-primary');
+                    tag.classList.add('btn-outline');
+                } else {
+                    selectedInterests.add(interest);
+                    tag.classList.remove('btn-outline');
+                    tag.classList.add('btn-primary');
+                }
+            });
+        });
+
+        // Get Recommendations
+        document.getElementById('getRecommendations').addEventListener('click', () => {
+            if (selectedInterests.size > 0) {
+                const recommendedScenarios = document.getElementById('recommendedScenarios');
+                recommendedScenarios.classList.remove('hidden');
+                
+                // Generate recommendations based on interests
+                const recommendations = generateRecommendations(Array.from(selectedInterests));
+                displayRecommendations(recommendations);
+            }
+        });
+
+        function generateRecommendations(interests) {
+            const scenarioMap = {
+                'innovation': ['Quantum Computing Breakthrough', 'Fusion Energy Mastery'],
+                'society': ['Digital Governance Revolution', 'Universal Basic Income Society'],
+                'economy': ['Post-Scarcity Economics', 'Decentralized Autonomous Organizations'],
+                'environment': ['Carbon Negative Civilization', 'Rewilding Earth'],
+                'ethics': ['AI Rights Movement', 'Digital Privacy Renaissance'],
+                'education': ['Personalized AI Tutors', 'Virtual Reality Classrooms'],
+                'health': ['Longevity Escape Velocity', 'Precision Medicine Era'],
+                'space': ['Mars Colony Established', 'Asteroid Mining Economy'],
+                'creativity': ['AI-Human Creative Partnerships', 'Immersive Art Experiences']
+            };
+            
+            const recommendations = [];
+            interests.forEach(interest => {
+                if (scenarioMap[interest]) {
+                    recommendations.push(...scenarioMap[interest]);
+                }
+            });
+            
+            return [...new Set(recommendations)].slice(0, 6); // Remove duplicates and limit to 6
+        }
+
+        function displayRecommendations(recommendations) {
+            const container = document.querySelector('#recommendedScenarios .grid');
+            container.innerHTML = '';
+            
+            recommendations.forEach((scenario, index) => {
+                const colors = ['primary', 'secondary', 'accent'];
+                const color = colors[index % 3];
+                
+                const scenarioCard = document.createElement('div');
+                scenarioCard.className = `card-hover p-6 cursor-pointer`;
+                scenarioCard.innerHTML = `
+                    <div class="w-12 h-12 rounded-lg bg-${color}/10 border border-${color}/20 flex items-center justify-center mb-4 glow-${color}">
+                        <svg class="w-6 h-6 text-${color}" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <h4 class="font-headline text-lg font-semibold mb-2 text-text-primary">${scenario}</h4>
+                    <p class="font-body text-sm text-text-secondary mb-4">Explore this scenario based on your interests and preferences.</p>
+                    <span class="badge-${color}">Recommended</span>
+                `;
+                
+                container.appendChild(scenarioCard);
+            });
+        }
+
+        // Generate Report
+        document.getElementById('generateReport').addEventListener('click', () => {
+            // Simulate report generation
+            alert('Detailed scenario comparison report will be generated and downloaded. This feature would integrate with a backend service in a real implementation.');
+        });
+
+        // Newsletter Form
+        document.querySelector('form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const email = e.target.querySelector('input[type="email"]').value;
+            const consent = e.target.querySelector('input[type="checkbox"]').checked;
+            
+            if (email && consent) {
+                alert('Thank you for subscribing! You will receive future technology insights and scenario updates.');
+                e.target.reset();
+            }
+        });
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Analytics Simulation (in real implementation, this would integrate with analytics services)
+        let timeOnPage = 0;
+        let sectionsCompleted = 0;
+
+        setInterval(() => {
+            timeOnPage += 1;
+            // Track engagement metrics
+        }, 1000);
+
+        // Track scroll depth
+        let maxScrollDepth = 0;
+        window.addEventListener('scroll', () => {
+            const scrollDepth = (window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100;
+            maxScrollDepth = Math.max(maxScrollDepth, scrollDepth);
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>
